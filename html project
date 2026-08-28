@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.c0">
+    <title>Project-1</title>
+
+    <center>
+        <h3 style="display:inline-block;font-family:'Trebuchet MS',sans-serif;
+font-size:22px;color:#fff;background:#3b4395;padding:8px 20px;
+border-radius:10px;letter-spacing:1px;margin:30;">
+            BMW M5 Competition
+        </h3>
+    </center>
+    <hr>
+    <center><img src="bmw_m5.jpg" alt="BMW M5" width="500" height="300">
+        <img src="bmw02.jpg" alt="BMW M5" width="500" height="300">
+    </center>
+
+    <br>
+    <p><b>
+            <h3> BMW M5 is a high-performance version of the BMW 5 Series automobile developed by BMW's motorsport
+                division, BMW M GmbH, built since 1984 with periodic interruptions. The M5 has continuously been
+                produced in the saloon body style, in some countries also as an estate.
+            </h3>
+        </b>
+    </p>
+    <br>
+    <p>
+    <h3>The M5 is powered by a 4.4-litre twin-turbocharged V8 engine, producing 617 horsepower and 553 lb-ft of torque.
+        It can accelerate from 0 to 60 mph in just 3.1 seconds and has a top speed of 155 mph (electronically limited).
+        The M5 also features an advanced all-wheel-drive system, adaptive suspension, and a range of driver assistance
+        technologies.
+        The M5 is known for its exceptional handling and driving dynamics, making it a favorite among enthusiasts and
+        performance car enthusiasts alike. It has won numerous awards for its performance, design, and overall driving
+        experience.</h3>
+    </p>
+    <br>
+    <p>
+    <h3>The F90 M5 is based on the G30 5 Series and uses an all-wheel drive ("xDrive") powertrain, being the first time
+        that an M5 has not been rear-wheel drive.The F90 M5 accelerates from a standstill to 100 km/h in 3.4 seconds,
+        and to 200 km/h in 11.1 seconds.In imperial measurements 97 km/h is reached in 2.8 seconds and 161 km/h in 6.6
+        seconds. The standing 400m (quarter mile) is achieved in 10.9 seconds, making this iteration of the M5 a
+        10-second car.</h3>
+    </p>
+    <p>
+    <h3>The engine is an evolution of the S63 from the previous generation. With a power output of 441 kW (600 PS; 591
+        hp) the new M5 has the same power as the limited edition "Competition Package" and "30 Jahre M5" models of the
+        previous generation, while the torque has been raised to 750 N⋅m, 70 N⋅m more than in the previous M5.
+        The transmission is the eight-speed ZF 8HP automatic transmission.The F90 is the first M5 to use a torque
+        converter automatic transmission (compared with the previous generation's dual-clutch transmission), which BMW
+        states was chosen for its durability and because shift times are not significantly slower than a dual-clutch
+        transmission.The manual transmission previously offered in North America was discontinued.</h3>
+    </p>
+</head>
+<hr>
+<center>Made by Alzaki | &copy;2026 </center>
+
+</html>
