@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equations of motion</title>
+</head>
+<body>
+    <center>
+        <h1>Equations of motion</h1>
+    </center>
+    <br>
+    <center>
+        <p>First Equation: v = u + at</p>
+        <p>Second Equation: s=ut+at<sup>2</sup>/2</p>
+        <p>Third Equation: v<sup>2</sup>=u<sup>2</sup>+2as</p>
+        <table>
+            <tr>
+                <td><b>v</b> = final velocity (m/s)</td>
+                <td><b>u</b> = initial velocity (m/s)</td>
+                <td><b>a</b> = acceleration (m/s<sup>2</sup>)</td>
+                <td><b>s</b> = displacement (m)</td>
+                <td><b>t</b> = time (s)</td>
+            </tr>
+        </table>
+    </center>
+    <b><i><u><s>This line is Bold, Italic, Underline, and Strikethrough</s></u></i></b>
+</body>
+</html>
