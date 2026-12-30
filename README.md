@@ -1,2 +1,3 @@
 # HTML-Projects
-These are some HTML based projects I've made During HTML Classes
+These are some HTML projects I made During HTML Classes.
+This help me to start my Front-End Web Development Journey.
